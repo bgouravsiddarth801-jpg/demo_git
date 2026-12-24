@@ -1,3 +1,4 @@
 # demo_git
-hi guys haaaa haaa haa
-okay
+#My first time using the symbols
+*Italic text: hi guys haaaa haaa haa*
+**okay**
